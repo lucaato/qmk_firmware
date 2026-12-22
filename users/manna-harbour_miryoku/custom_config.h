@@ -21,7 +21,7 @@
 //#define UNICODE_KEY_LNX	LCTL(LSFT(KC_U))
 
 #define CUSTOM_ENABLE_COMPOSITE_ACCENT_FUNCTION(NAME, KEY, UNICODE)       \
-void NAME(tap_dance_state_t *state, void *user_data) {          \
+void NAME(tap_dance_state_t *state, void *user_data) {                    \
   if (state->count == 1) {                                                \
     tap_code16(KEY);                                                      \
   }                                                                       \
